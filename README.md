@@ -1,13 +1,14 @@
 # Applify HQ
 
 Landing page for Ian's apps, deployed on Cloudflare Pages at
-https://applifyhq.pages.dev.
+https://applifyhq.com.
 
 ## Apps
 
-- **IronBoard** — https://iron-board.pages.dev — gym leaderboard
-- **Mana Radar** — https://mana-radar.pages.dev — live MTG player finder
-- **FocusFlow** — https://focus-flow-timer.pages.dev — to-do list with Pomodoro
+- **IronBoard** — https://ironboard.applifyhq.com — gym leaderboard
+- **Mana Radar** — https://manaradar.applifyhq.com — live MTG player finder
+- **FocusFlow** — https://focusflow.applifyhq.com — to-do list with Pomodoro
+- **Harvest Tracker** — https://harvest.applifyhq.com — Louisiana duck season log
 - **Loops** — https://loops2026.netlify.app — close the loop on your day (Netlify-hosted)
 
 ## Deploy
